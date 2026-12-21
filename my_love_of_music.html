@@ -1,222 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Teddy Vadmad's Interactive Music Lab — Live coding with Strudel and a custom beat sequencer">
-    <title>Teddy Vadmad | My Love of Music</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonus disc: my love of music · Teddy Vadmad</title>
+  <meta name="description" content="Teddy Vadmad's music page: Beat Lab, a drum sequencer built on the Web Audio API, live-coded Strudel patterns, and a crate of records from his Discogs collection.">
+  <link rel="canonical" href="https://teddyvadmad.com/my_love_of_music.html">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bonus disc: my love of music · Teddy Vadmad">
+  <meta property="og:description" content="Make a beat in Beat Lab, play live-coded patterns, and flip through the record crate.">
+  <meta property="og:url" content="https://teddyvadmad.com/my_love_of_music.html">
+  <meta property="og:image" content="https://teddyvadmad.com/assets/profile.jpg">
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231d1c1a'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23c8452d'/%3E%3Ccircle cx='16' cy='16' r='1.5' fill='%23f3eee2'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/sleeve.css">
+  <link rel="stylesheet" href="css/music.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
-
 <body>
-    <!-- Mouse Splash Effect -->
-    <div id="splash-effect" class="splash-effect"></div>
 
-    <!-- Three.js Background Canvas -->
-    <canvas id="three-canvas"></canvas>
+<header class="bar">
+  <a class="bar-name" href="index.html">Teddy Vadmad</a>
+  <nav aria-label="Sections">
+    <a href="#beat-lab">Beat Lab</a>
+    <a href="#sessions">Sessions</a>
+    <a href="#crate">The crate</a>
+    <a href="index.html">← Main record</a>
+  </nav>
+</header>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Teddy Vadmad</a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="index.html#about" class="nav-link">About</a></li>
-                <li><a href="index.html#experience" class="nav-link">Experience</a></li>
-                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
-                <li><a href="index.html#education" class="nav-link">Education</a></li>
-                <li><a href="index.html#contact" class="nav-link nav-cta">Contact</a></li>
-                <li><a href="my_love_of_music.html" class="nav-link">🎵 Music</a></li>
-            </ul>
-            <!-- Social Links -->
-            <div class="nav-social">
-                <a href="https://linkedin.com/in/teddy-vadmad" target="_blank" title="LinkedIn">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                        <rect x="2" y="9" width="4" height="12"></rect>
-                        <circle cx="4" cy="4" r="2"></circle>
-                    </svg>
-                </a>
-                <a href="https://www.facebook.com/teddy.vadmad" target="_blank" title="Facebook">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                    </svg>
-                </a>
-                <a href="https://www.instagram.com/teddy_vadmad/" target="_blank" title="Instagram">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                </a>
-            </div>
-            <!-- Theme Switcher -->
-            <div class="theme-switcher">
-                <button class="theme-btn" data-theme="light" title="Light Mode">☀️</button>
-                <button class="theme-btn" data-theme="dark" title="Dark Mode">🌙</button>
-                <div class="color-picker-wrapper">
-                    <button class="theme-btn color-picker-btn" title="Custom Color">🎨</button>
-                    <div class="color-wheel-popup">
-                        <canvas id="color-wheel" class="color-wheel-canvas" width="120" height="120"></canvas>
-                        <div class="color-preview"></div>
-                    </div>
-                </div>
-            </div>
+<main>
+
+  <!-- Disc label -->
+  <section class="hero music-hero">
+    <div class="wrap music-hero-grid">
+      <div class="label-disc" aria-hidden="true">
+        <div class="label">
+          <span class="label-top">Bonus disc</span>
+          <span class="label-title">My love<br>of music</span>
+          <span class="label-bottom">TV-2026-B · 45 RPM</span>
         </div>
-    </nav>
+      </div>
+      <div class="intro">
+        <p class="kicker">Bonus disc · Side B</p>
+        <h1>My love of music</h1>
+        <p class="lede">Music is the code of emotions. Make a beat in Beat Lab, play with live-coded patterns, and flip through the records on my shelf.</p>
+        <ol class="mini-tracklist">
+          <li><a href="#beat-lab"><span>B1</span>Beat Lab</a></li>
+          <li><a href="#sessions"><span>B2</span>Live-coded sessions</a></li>
+          <li><a href="#crate"><span>B3</span>The crate</a></li>
+          <li><a href="#listening"><span>B4</span>What I listen to</a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
-    <main id="page-content">
-        <!-- Music Hero -->
-        <section class="music-hero">
-            <h1 class="music-title">🎵 My Love of Music</h1>
-            <p class="music-subtitle">
-                Music is the code of emotions. Explore live-coded patterns, play with the beat sequencer,
-                and discover the sounds that fuel my coding sessions.
-            </p>
-        </section>
+  <!-- Beat Lab -->
+  <section id="beat-lab" class="paper">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Beat Lab</h2>
+        <p>A 16-step drum sequencer I built with the Web Audio API. Click the grid, or load the demo.</p>
+      </div>
 
-        <!-- Strudel Live Coding Section -->
-        <section class="strudel-section">
-            <div class="container">
-                <div class="strudel-intro">
-                    <h2 class="section-title">Live Coded Patterns</h2>
-                    <p>Interactive music patterns built with <a href="https://strudel.cc" target="_blank"
-                            style="color: var(--accent);">Strudel</a> — a browser-based live coding environment.
-                        Hit play, tweak the code, and make it your own!</p>
-                </div>
-                <div class="strudel-grid">
-                    <!-- Pattern 1: Ambient -->
-                    <div class="strudel-card glass-card">
-                        <div class="strudel-card-header">
-                            <span class="strudel-card-emoji">🌊</span>
-                            <div class="strudel-card-info">
-                                <h3>Ambient Drift</h3>
-                                <p>Layered pads and gentle melodies for deep focus</p>
-                            </div>
-                        </div>
-                        <iframe src="https://strudel.cc/#bm90ZSgiYzMgZWIzIGczIGJiMiIpLnNvdW5kKCJwaWFubyIpLnJvb20oMik="
-                            loading="lazy" allow="autoplay" sandbox="allow-scripts allow-same-origin"></iframe>
-                    </div>
+      <div class="seq-deck">
+        <div class="seq-controls">
+          <button class="seq-btn seq-btn-play" id="seq-play" type="button">▶ Play</button>
+          <button class="seq-btn" id="seq-demo" type="button">Load demo beat</button>
+          <button class="seq-btn" id="seq-clear" type="button">✕ Clear</button>
+          <label class="seq-tempo">BPM
+            <input type="range" id="seq-bpm" min="60" max="200" value="120">
+            <span class="seq-tempo-val" id="seq-bpm-val">120</span>
+          </label>
+        </div>
+        <div class="seq-grid" id="seq-grid"></div>
+        <div class="seq-visualizer"><canvas id="seq-visualizer-canvas"></canvas></div>
+      </div>
+      <p class="hint">Sound plays after your first click. Turn your volume down a little first.</p>
+    </div>
+  </section>
 
-                    <!-- Pattern 2: Drum Machine -->
-                    <div class="strudel-card glass-card">
-                        <div class="strudel-card-header">
-                            <span class="strudel-card-emoji">🥁</span>
-                            <div class="strudel-card-info">
-                                <h3>Drum Machine</h3>
-                                <p>Punchy beats and rhythmic patterns — tweak the groove!</p>
-                            </div>
-                        </div>
-                        <iframe src="https://strudel.cc/#cygiYmQgc2QgLiBiZCBzZCB+IGhoIikuYmFuaygiUm9sYW5kVFI4MDgiKQ=="
-                            loading="lazy" allow="autoplay" sandbox="allow-scripts allow-same-origin"></iframe>
-                    </div>
+  <!-- Strudel -->
+  <section id="sessions" class="paper alt-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Live-coded sessions</h2>
+        <p>Patterns written in <a href="https://strudel.cc" target="_blank" rel="noopener">Strudel</a>, a live-coding environment in the browser. Press play, change the code, make it yours.</p>
+      </div>
+      <div class="sessions">
+        <article class="session">
+          <header><span class="no">S1</span><div><h3>Ambient Drift</h3><p>Layered pads and gentle melodies for deep focus</p></div></header>
+          <iframe title="Strudel pattern: Ambient Drift" src="https://strudel.cc/#bm90ZSgiYzMgZWIzIGczIGJiMiIpLnNvdW5kKCJwaWFubyIpLnJvb20oMik=" loading="lazy" allow="autoplay" sandbox="allow-scripts allow-same-origin"></iframe>
+        </article>
+        <article class="session">
+          <header><span class="no">S2</span><div><h3>Drum Machine</h3><p>Punchy beats and rhythmic patterns. Tweak the groove.</p></div></header>
+          <iframe title="Strudel pattern: Drum Machine" src="https://strudel.cc/#cygiYmQgc2QgLiBiZCBzZCB+IGhoIikuYmFuaygiUm9sYW5kVFI4MDgiKQ==" loading="lazy" allow="autoplay" sandbox="allow-scripts allow-same-origin"></iframe>
+        </article>
+        <article class="session">
+          <header><span class="no">S3</span><div><h3>Synth Playground</h3><p>Arpeggiated synths and evolving textures</p></div></header>
+          <iframe title="Strudel pattern: Synth Playground" src="https://strudel.cc/#bm90ZSgiYzMgZWIzIGczIGJiMyIpLnMoInNhd3Rvb3RoIikuY3V0b2ZmKDgwMCkuZGVsYXkoLjI1KS5kZWxheXRpbWUoIi4xMjUgLjIiKS5kZWxheWZlZWRiYWNrKC42KQ==" loading="lazy" allow="autoplay" sandbox="allow-scripts allow-same-origin"></iframe>
+        </article>
+      </div>
+    </div>
+  </section>
 
-                    <!-- Pattern 3: Synth Melody -->
-                    <div class="strudel-card glass-card">
-                        <div class="strudel-card-header">
-                            <span class="strudel-card-emoji">✨</span>
-                            <div class="strudel-card-info">
-                                <h3>Synth Playground</h3>
-                                <p>Arpeggiated synths and evolving textures</p>
-                            </div>
-                        </div>
-                        <iframe
-                            src="https://strudel.cc/#bm90ZSgiYzMgZWIzIGczIGJiMyIpLnMoInNhd3Rvb3RoIikuY3V0b2ZmKDgwMCkuZGVsYXkoLjI1KS5kZWxheXRpbWUoIi4xMjUgLjIiKS5kZWxheWZlZWRiYWNrKC42KQ=="
-                            loading="lazy" allow="autoplay" sandbox="allow-scripts allow-same-origin"></iframe>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- Discogs -->
+  <section id="crate" class="crate">
+    <div class="wrap">
+      <div class="section-head on-dark">
+        <h2>The crate</h2>
+        <p class="crate-meta" id="crate-meta">Records from my collection, synced from Discogs.</p>
+      </div>
+      <ul class="crate-grid" id="crate-grid" aria-live="polite"></ul>
+      <p class="crate-empty" id="crate-empty">The crate is being filled. Check back soon.</p>
+      <a class="btn btn-light crate-more" id="crate-more" href="https://www.discogs.com/" target="_blank" rel="noopener" hidden>See the whole collection on Discogs</a>
+    </div>
+  </section>
 
-        <!-- Beat Sequencer Section -->
-        <section class="sequencer-section">
-            <div class="container">
-                <div class="sequencer-intro">
-                    <h2 class="section-title">Beat Lab</h2>
-                    <p>Click the grid to compose your own beats. Featuring drum sounds and synth voices —
-                        all powered by the Web Audio API.</p>
-                </div>
+  <!-- Genres -->
+  <section id="listening" class="paper">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What I listen to</h2>
+        <p>And when.</p>
+      </div>
+      <dl class="credit-list">
+        <div><dt>Electronic &amp; ambient</dt><dd>Deep focus beats and atmospheric soundscapes for late-night coding sessions.</dd></div>
+        <div><dt>Rock &amp; metal</dt><dd>High-energy anthems for when the bugs just won't quit.</dd></div>
+        <div><dt>Lo-fi &amp; jazz</dt><dd>Relaxing vibes for planning, architecture and creative thinking.</dd></div>
+      </dl>
+      <p class="back-link"><a class="btn" href="index.html">← Back to the main record</a></p>
+    </div>
+  </section>
+</main>
 
-                <div class="sequencer-wrapper glass-card">
-                    <div class="seq-controls">
-                        <button class="seq-btn seq-btn-play" id="seq-play">▶ Play</button>
-                        <button class="seq-btn seq-btn-clear" id="seq-clear">✕ Clear</button>
-                        <div class="seq-tempo">
-                            <label>BPM</label>
-                            <input type="range" id="seq-bpm" min="60" max="200" value="120">
-                            <span class="seq-tempo-val" id="seq-bpm-val">120</span>
-                        </div>
-                    </div>
+<footer class="foot">
+  <div class="wrap">
+    <p>Dedicated to my wife May and my furry child, Lora 🐈‍⬛</p>
+    <p class="fine">© 2026 Teddy Vadmad · Made in Kfar Saba</p>
+  </div>
+</footer>
 
-                    <div class="seq-grid" id="seq-grid"></div>
-
-                    <div class="seq-visualizer">
-                        <canvas id="seq-visualizer-canvas"></canvas>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Genre Cards -->
-        <section class="genre-section">
-            <div class="container">
-                <h2 class="section-title" style="text-align:center; margin-bottom: var(--space-8);">What I Listen To
-                </h2>
-                <div class="genre-grid">
-                    <div class="genre-card glass-card">
-                        <div class="genre-icon">🎧</div>
-                        <h3>Electronic & Ambient</h3>
-                        <p>Deep focus beats and atmospheric soundscapes for late-night coding sessions.</p>
-                    </div>
-                    <div class="genre-card glass-card">
-                        <div class="genre-icon">🎸</div>
-                        <h3>Rock & Metal</h3>
-                        <p>High energy anthems for when the bugs just won't quit.</p>
-                    </div>
-                    <div class="genre-card glass-card">
-                        <div class="genre-icon">🎹</div>
-                        <h3>Lo-Fi & Jazz</h3>
-                        <p>Relaxing vibes for planning, architecture, and creative thinking.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="container">
-                <p>&copy; 2026 Teddy Vadmad. Built with ❤️ and Three.js<br>
-                    <small style="opacity: 0.8;">Dedicated to my wife May and my furry child, Lora 🐈‍⬛</small>
-                </p>
-            </div>
-        </footer>
-    </main>
-
-    <!-- Scripts -->
-    <script defer src="js/spa-router.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script defer src="js/splash-effect.js"></script>
-    <script defer src="js/three-background.js"></script>
-    <script defer src="js/main.js"></script>
-    <script defer src="js/beat-sequencer.js"></script>
-    <script defer src="js/color-wheel.js"></script>
+<script src="js/beat-sequencer.js" defer></script>
+<script src="js/crate.js" defer></script>
 </body>
-
 </html>

@@ -47,20 +47,30 @@
             steps.className = 'seq-steps';
 
             for (let i = 0; i < STEPS; i++) {
-                const step = document.createElement('div');
+                const step = document.createElement('button');
+                step.type = 'button';
                 step.className = 'seq-step off';
                 step.dataset.step = i;
                 step.dataset.instrument = inst.key;
+                step.setAttribute('aria-label', inst.name + ', step ' + (i + 1));
+                step.setAttribute('aria-pressed', 'false');
                 step.addEventListener('click', () => {
-                    pattern[inst.key][i] = !pattern[inst.key][i];
-                    step.classList.toggle('on');
-                    step.classList.toggle('off');
+                    setStep(inst.key, i, !pattern[inst.key][i]);
                 });
                 steps.appendChild(step);
             }
             row.appendChild(steps);
             grid.appendChild(row);
         });
+
+        function setStep(key, i, on) {
+            pattern[key][i] = on;
+            const el = grid.querySelector(`.seq-step[data-instrument="${key}"][data-step="${i}"]`);
+            if (!el) return;
+            el.classList.toggle('on', on);
+            el.classList.toggle('off', !on);
+            el.setAttribute('aria-pressed', String(on));
+        }
 
         // Audio context
         function getAudioCtx() {
@@ -239,15 +249,31 @@
             }
         });
 
-        clearBtn.addEventListener('click', () => {
+        function clearAll() {
             instruments.forEach(inst => {
-                pattern[inst.key] = new Array(STEPS).fill(false);
+                for (let i = 0; i < STEPS; i++) setStep(inst.key, i, false);
             });
-            document.querySelectorAll('.seq-step.on').forEach(s => {
-                s.classList.remove('on');
-                s.classList.add('off');
+        }
+
+        clearBtn.addEventListener('click', clearAll);
+
+        // Demo beat, so a first-time visitor hears something straight away
+        const demoBtn = document.getElementById('seq-demo');
+        const DEMO = {
+            kick:  [0, 4, 8, 11, 12],
+            snare: [4, 12],
+            hihat: [0, 2, 4, 6, 8, 10, 12, 14],
+            clap:  [12],
+            bass:  [0, 3, 8, 10],
+            synth: [6, 14]
+        };
+        if (demoBtn) {
+            demoBtn.addEventListener('click', () => {
+                clearAll();
+                Object.keys(DEMO).forEach(key => DEMO[key].forEach(i => setStep(key, i, true)));
+                if (!isPlaying) playBtn.click();
             });
-        });
+        }
 
         // Visualizer
         function drawVisualizer() {
@@ -255,7 +281,7 @@
             const canvas = visualizerCanvas;
             canvas.width = canvas.offsetWidth * 2;
             canvas.height = canvas.offsetHeight * 2;
-            visCtx.scale(2, 2);
+            visCtx.setTransform(2, 0, 0, 2, 0, 0); // was scale(2,2), which compounded on every Play
 
             const bufferLength = analyser.frequencyBinCount;
             const dataArray = new Uint8Array(bufferLength);
@@ -274,8 +300,7 @@
                 let x = 0;
                 for (let i = 0; i < bufferLength; i++) {
                     const barHeight = (dataArray[i] / 255) * h;
-                    const hue = (i / bufferLength) * 260 + 220;
-                    visCtx.fillStyle = `hsla(${hue}, 80%, 60%, 0.8)`;
+                    visCtx.fillStyle = i % 4 === 0 ? '#c8452d' : '#1d1c1a';
                     visCtx.fillRect(x, h - barHeight, barWidth - 1, barHeight);
                     x += barWidth;
                 }

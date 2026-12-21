@@ -1,0 +1,92 @@
+/* Music page ("bonus disc"): builds on sleeve.css */
+
+/* ── Hero: a record label ── */
+.music-hero-grid { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 72px; align-items: center; }
+.label-disc { width: 100%; aspect-ratio: 1; border-radius: 50%; position: relative;
+              background: repeating-radial-gradient(circle, #141414 0 2px, #1e1e1e 2px 3px); box-shadow: 0 16px 40px rgba(0,0,0,.5); }
+.label-disc::before { content: ''; position: absolute; inset: 0; border-radius: 50%;
+                      background: conic-gradient(from 20deg, transparent 0 40deg, rgba(255,255,255,.07) 55deg, transparent 75deg 220deg, rgba(255,255,255,.05) 235deg, transparent 255deg); }
+.label { position: absolute; inset: 31%; border-radius: 50%; background: var(--red); color: var(--paper);
+         display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6%; }
+.label::after { content: ''; position: absolute; left: 50%; top: 50%; width: 7%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: var(--wall); }
+.label > span { position: absolute; left: 0; right: 0; }
+.label-top, .label-bottom { font: 500 10px var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+.label-top { top: 11%; }
+.label-title { top: 21%; font: italic 600 clamp(14px, 1.6vw, 18px)/1.05 var(--serif); }
+.label-bottom { bottom: 22%; }
+.label-disc:hover::before { animation: spin 3s linear infinite; }
+
+.mini-tracklist { list-style: none; padding: 0; margin: 30px 0 0; border-top: 1px solid #4a4843; max-width: 420px; }
+.mini-tracklist li { border-bottom: 1px solid #4a4843; }
+.mini-tracklist a { display: flex; gap: 18px; padding: 11px 0; text-decoration: none; color: #e9e2d0; transition: color .2s, padding .2s; }
+.mini-tracklist a:hover { color: #fff; padding-left: 6px; }
+.mini-tracklist span { font: 500 13px var(--mono); color: #e07a62; padding-top: 3px; }
+
+/* ── Beat Lab ── */
+.seq-deck { background: #fbf8f1; border: 2px solid var(--ink); padding: 22px; box-shadow: 6px 6px 0 var(--ink); }
+.seq-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 20px; }
+.seq-btn { font: 500 13px var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 10px 16px; background: transparent; color: var(--ink);
+           border: 1.5px solid var(--ink); border-radius: 2px; cursor: pointer; }
+.seq-btn:hover { background: var(--ink); color: var(--paper); }
+.seq-btn-play { background: var(--red); border-color: var(--red); color: #fff; min-width: 110px; }
+.seq-btn-play:hover, .seq-btn-play.active { background: var(--red-dark); border-color: var(--red-dark); color: #fff; }
+.seq-tempo { margin-left: auto; display: flex; align-items: center; gap: 10px; font: 500 13px var(--mono); letter-spacing: .06em; }
+.seq-tempo input { accent-color: var(--red); width: 140px; }
+.seq-tempo-val { min-width: 3ch; }
+
+.seq-grid { display: grid; gap: 6px; }
+.seq-row { display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-items: center; }
+.seq-label { font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.seq-steps { display: grid; grid-template-columns: repeat(16, 1fr); gap: 5px; }
+.seq-step { aspect-ratio: 1; min-width: 0; padding: 0; border: 1.5px solid #cfc6b3; background: #efe9db; border-radius: 3px; cursor: pointer; transition: background .08s; }
+.seq-step:nth-child(4n+1) { border-color: #b3a991; }
+.seq-step:hover { background: #e2d9c4; }
+.seq-step.on { background: var(--ink); border-color: var(--ink); }
+.seq-step.active { box-shadow: 0 0 0 2px var(--red); }
+.seq-step.on.active { background: var(--red); border-color: var(--red); }
+.seq-visualizer { height: 64px; margin-top: 18px; border-top: 1px dotted var(--rule); }
+.seq-visualizer canvas { width: 100%; height: 100%; display: block; }
+.hint { font: 400 13px var(--mono); color: var(--muted); margin-top: 18px; }
+
+/* ── Strudel sessions ── */
+.alt-paper { background: var(--paper-2); }
+.section-head a { color: var(--ink); text-decoration-color: var(--red); text-underline-offset: 3px; }
+.sessions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.session header { display: flex; gap: 14px; margin-bottom: 14px; }
+.session .no { font: 500 13px var(--mono); color: var(--red); padding-top: 5px; }
+.session h3 { font: 600 23px/1.2 var(--serif); }
+.session header p { font-size: 16px; color: var(--ink-soft); margin-top: 4px; }
+.session iframe { width: 100%; height: 300px; border: 2px solid var(--ink); background: #222; display: block; }
+
+/* ── The crate (Discogs) ── */
+.crate { background: var(--wall); color: var(--paper); padding: 96px 0; }
+.section-head.on-dark { border-bottom-color: var(--paper); }
+.section-head.on-dark p { color: #a59f92; }
+.crate-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 28px 22px; }
+.crate-grid a { text-decoration: none; display: block; }
+.crate-cover { aspect-ratio: 1; background: #1a1a1a; box-shadow: 0 8px 18px rgba(0,0,0,.45); overflow: hidden; position: relative; transition: transform .25s; }
+.crate-cover img { width: 100%; height: 100%; object-fit: cover; }
+.crate-cover.no-art { background: repeating-radial-gradient(circle, #141414 0 2px, #1e1e1e 2px 3px); }
+.crate-cover.no-art::after { content: ''; position: absolute; inset: 36%; border-radius: 50%; background: var(--red); }
+.crate-grid a:hover .crate-cover { transform: translateY(-6px) rotate(-1.5deg); }
+.crate-artist { font: 400 12px var(--mono); color: #a59f92; margin-top: 12px; letter-spacing: .02em; }
+.crate-title { font: 600 17px/1.25 var(--serif); color: var(--paper); margin-top: 3px; }
+.crate-year { font: 400 12px var(--mono); color: #8a8478; margin-top: 3px; }
+.crate-empty { font: 400 14px var(--mono); color: #a59f92; }
+.crate-more { margin-top: 44px; }
+.back-link { margin-top: 48px; }
+
+@media (max-width: 960px) {
+  .music-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .label-disc { max-width: 320px; }
+  .sessions { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .seq-deck { padding: 14px; box-shadow: 4px 4px 0 var(--ink); }
+  .seq-tempo { margin-left: 0; width: 100%; }
+  .seq-tempo input { flex: 1; }
+  .seq-row { grid-template-columns: 1fr; gap: 4px; }
+  .seq-steps { grid-template-columns: repeat(8, 1fr); }
+  .crate-grid { grid-template-columns: repeat(2, 1fr); gap: 22px 16px; }
+  .crate { padding: 64px 0; }
+}
