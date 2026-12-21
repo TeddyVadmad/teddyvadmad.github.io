@@ -1,0 +1,957 @@
+{
+ "username": "Dubonchik",
+ "total": 95,
+ "releases": [
+  {
+   "id": 38035488,
+   "title": "Vol.1",
+   "artist": "Angine De Poitrine",
+   "year": 2026,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/wau83XBM81N1wiZvzA0LCmFqtuHkq7Rez9WIiM603nE/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDM1/NDg4LTE3ODYyMTAx/NTAtMjY5MS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/38035488",
+   "added": "2026-10-13T14:44:10-07:00"
+  },
+  {
+   "id": 37602717,
+   "title": "Vol. II",
+   "artist": "Angine De Poitrine",
+   "year": 2026,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/q_z-uafAzIoREVrx-u9R3VWuRASk_KZA3dlv59I7GFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjAy/NzE3LTE3ODEyNjQy/NzAtODk4MC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/37602717",
+   "added": "2026-10-13T14:43:33-07:00"
+  },
+  {
+   "id": 29440021,
+   "title": "Rebirth (Greatest Hits)",
+   "artist": "Old Gods Of Asgard",
+   "year": 2023,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/VnJIUcEZzw_tZ11i-EAW9K7Gl_y_LUk34dlW4bYYjvs/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDQw/MDIxLTE3MDQ4OTU3/NzctMzMxMi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/29440021",
+   "added": "2026-09-25T15:39:32-07:00"
+  },
+  {
+   "id": 34228102,
+   "title": "Kollage",
+   "artist": "Bahamadia",
+   "year": 2025,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/U2ZOW9RpvBBUDUkvLAoYIU0ahx2mDj6B_TKbBIGn7nE/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjI4/MTAyLTE3NDk1NTI5/MzktMTUxNS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/34228102",
+   "added": "2026-08-22T09:49:08-07:00"
+  },
+  {
+   "id": 494772,
+   "title": "Herb Alpert Presents Sergio Mendes & Brasil '66",
+   "artist": "Sérgio Mendes & Brasil '66",
+   "year": 1968,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/IeSXxO-fQFDRDIxugttMJ-nPm_8qKqV2oqETVgpq4u0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDc3/Mi0xNjA2NjY5OTkx/LTE4MTcuanBlZw.jpeg",
+   "url": "https://www.discogs.com/release/494772",
+   "added": "2026-07-06T15:42:34-07:00"
+  },
+  {
+   "id": 1225604,
+   "title": "The Rainbow Goblins",
+   "artist": "Masayoshi Takanaka",
+   "year": 1981,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/Sjd4OCh7l3tg-SA2f2mDTP1h4EgCwSBFLYMyU4FhAt0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjU2/MDQtMTc2MzkwNjgz/Ni03Mzg0LnBuZw.jpeg",
+   "url": "https://www.discogs.com/release/1225604",
+   "added": "2026-06-15T23:20:40-07:00"
+  },
+  {
+   "id": 33636189,
+   "title": "Kingdom Come: Deliverance II (Official Soundtrack)",
+   "artist": "Jan Valta, Adam Sporka",
+   "year": 2025,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/xYnNWvxbkkLU0TJqQodpwXYPDFAIxzxEU-Yozv3UFLo/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjM2/MTg5LTE3NDQxMDYz/NzQtNjIwNi5wbmc.jpeg",
+   "url": "https://www.discogs.com/release/33636189",
+   "added": "2026-06-02T03:38:16-07:00"
+  },
+  {
+   "id": 11022902,
+   "title": "Like A Ship... (Without A Sail)",
+   "artist": "Pastor T. L. Barrett, The Youth For Christ Choir",
+   "year": 2017,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/pkDlKoC-PMRdP8qMby-LdPHsLJF8MIaatoX6yzslbKk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDIy/OTAyLTE1MzYzNTYx/MzItOTIzMi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/11022902",
+   "added": "2026-06-02T03:37:35-07:00"
+  },
+  {
+   "id": 3810966,
+   "title": "Brasilian Skies = ブラジリアン・スカイズ",
+   "artist": "Masayoshi Takanaka, Masayoshi Takanaka",
+   "year": 1978,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/cajVLkeTprWIAxkkrC__0KMlkZDvdvvPPfQUc0e8t1o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTA5/NjYtMTYxNjI4NjM0/MC05NDMwLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/3810966",
+   "added": "2026-05-13T02:45:05-07:00"
+  },
+  {
+   "id": 4825044,
+   "title": "Takanaka",
+   "artist": "Masayoshi Takanaka",
+   "year": 1977,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/bTGbxcRkOJ8OBKj4SGdJ1dOL-h62-fX-4PBWz88sDIA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjUw/NDQtMTUwMTU3NjAw/MC00MTE0LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/4825044",
+   "added": "2026-05-13T02:44:46-07:00"
+  },
+  {
+   "id": 10374059,
+   "title": "Black Sabbath",
+   "artist": "Black Sabbath",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/yLkmR-zlxMVOHaC0V97xtnun1qhN8MAieny8fOHmXGA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzc0/MDU5LTE0OTc5NzQ5/NjctNTg2Mi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/10374059",
+   "added": "2026-05-03T12:11:16-07:00"
+  },
+  {
+   "id": 6005642,
+   "title": "Vibrations",
+   "artist": "Roy Ayers Ubiquity",
+   "year": null,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/XtTIE6R8w68kW9KgsatUuJrs7a-7WoOl7zuU_2HzleI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMDU2/NDItMTQwODYyOTg0/MS03MzE3LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/6005642",
+   "added": "2025-10-22T07:53:50-07:00"
+  },
+  {
+   "id": 13888408,
+   "title": "Группа Крови",
+   "artist": "Кино",
+   "year": 2019,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/Uuu6bt2U2cW9KBb95sZHRVzfETR594XB2XgglgYxb88/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODg4/NDA4LTE1Njg0ODUw/NzUtODE0OC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/13888408",
+   "added": "2025-10-22T07:52:06-07:00"
+  },
+  {
+   "id": 14517341,
+   "title": "Звезда По Имени Солнце",
+   "artist": "Кино",
+   "year": 2019,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/ULrFEJZxqFFI6P6gnZZ-3sb4_Xs856Hrmp2CVV-D12g/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTE3/MzQxLTE2OTc4OTg3/NTctNzExNS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/14517341",
+   "added": "2025-10-22T07:52:05-07:00"
+  },
+  {
+   "id": 24124463,
+   "title": "Casiopea",
+   "artist": "Casiopea",
+   "year": 2022,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/Fwif0oxWUVu0_yEhzaqFtTWCC0Tol1tgPFrElUPdR6I/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTI0/NDYzLTE2NTk4NDgz/MjctMzUwNC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/24124463",
+   "added": "2025-10-22T07:51:42-07:00"
+  },
+  {
+   "id": 10097404,
+   "title": "Surrealistic Pillow",
+   "artist": "Jefferson Airplane",
+   "year": 2017,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/Rh8smiyYhk-3pHYaf5hnCa5zfIcInPolEFi9aGSdyU0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDk3/NDA0LTE1MzIyODM5/NzgtODc5OC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/10097404",
+   "added": "2025-09-25T15:56:33-07:00"
+  },
+  {
+   "id": 18616576,
+   "title": "Super What?",
+   "artist": "Czarface, MF Doom",
+   "year": 2021,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/2s7C0NDncMApMfrY0KeZND-VEn2WWIieNc97EGmqr9c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjE2/NTc2LTE2MjMwNzQx/MTEtODc2OS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/18616576",
+   "added": "2025-09-04T12:49:31-07:00"
+  },
+  {
+   "id": 242785,
+   "title": "Madvillainy",
+   "artist": "MF Doom, Madlib, Madvillain",
+   "year": 2004,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/nqGrV-wr5XpxWHm39LPr164FSBTgRDMDDpkNzGpEv-Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjc4/NS0xNjYyMjA3MDQx/LTc0NjcuanBlZw.jpeg",
+   "url": "https://www.discogs.com/release/242785",
+   "added": "2025-09-04T12:12:15-07:00"
+  },
+  {
+   "id": 4496908,
+   "title": "Operation: Doomsday",
+   "artist": "MF Doom",
+   "year": 2013,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/Fej4BhzkdpGm42AEBJoH4ElJSrokofy4XxWUyUIZ_tE/rs:fit/g:sm/q:90/h:600/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTY5/MDgtMTM2OTExNzcy/Ni02NjIzLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/4496908",
+   "added": "2025-09-04T12:10:51-07:00"
+  },
+  {
+   "id": 32249100,
+   "title": "MM..Food",
+   "artist": "MF Doom",
+   "year": 2024,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/WJSCYZB5dLF84BiIoXWxgTFoWtHWb_RpLb8rdmEGFis/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjQ5/MTAwLTE3NTAyMjMz/NTItMTE3Ny5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/32249100",
+   "added": "2025-09-04T12:10:17-07:00"
+  },
+  {
+   "id": 6838041,
+   "title": "Stand Up",
+   "artist": "Jethro Tull",
+   "year": 1973,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/ZH_0MlOq3UMnrzUNdZJntxCX5oXtlCY2Z92WdpiNZmE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4Mzgw/NDEtMTU0OTc1MjUz/MC01Mjc5LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/6838041",
+   "added": "2025-09-04T12:09:33-07:00"
+  },
+  {
+   "id": 18643294,
+   "title": "Symphonie Nr. 2 In D-Dur Op. 73 / Akademische Festouvertüre",
+   "artist": "Johannes Brahms, Tonhalle-Orchester Zürich, Josef Krips",
+   "year": null,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/ZFY8ccW7a5cLTFcvlzRSvws_T1Hec74jfeDK9XhwVp0/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjQz/Mjk0LTE3NDQ3Mzk5/NTktNTAzMS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/18643294",
+   "added": "2025-09-04T12:08:28-07:00"
+  },
+  {
+   "id": 12030716,
+   "title": "עובדים עלינו עבודה עברית חלק ב",
+   "artist": "הגשש החיוור",
+   "year": 1977,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/zs9MMaDxCOiPWDaFUJJYw_6pXBG0FdL_CeaT7--vHpc/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMw/NzE2LTE1NjQxMDQ4/MTAtODIzNi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/12030716",
+   "added": "2025-09-04T12:08:00-07:00"
+  },
+  {
+   "id": 30018139,
+   "title": "לא אלבום אבל הנה",
+   "artist": "גיאגיא ואיילו",
+   "year": 2024,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/1WXn1NOzLZPeoG7dp-Yswon4aEkbwdRjdiFUKpWKGGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDE4/MTM5LTE3MDk3MzY0/MDctODc5Mi5wbmc.jpeg",
+   "url": "https://www.discogs.com/release/30018139",
+   "added": "2025-09-04T12:07:26-07:00"
+  },
+  {
+   "id": 10813003,
+   "title": "‏100 שירים ראשונים",
+   "artist": "Various",
+   "year": 1981,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/e2cWpdzCFRXFZm-Vpc0xenKz2eQzsKuXO9Q-VHzNd1A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODEz/MDAzLTE1NjU2NDMy/NzUtMTIxOC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/10813003",
+   "added": "2025-09-04T12:06:58-07:00"
+  },
+  {
+   "id": 20595541,
+   "title": "זקני צפת",
+   "artist": "זקני צפת",
+   "year": 2021,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/jNY7ktBTcO2oAsQf0PdgAWD0jfANbea_n2It_vATHKw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTk1/NTQxLTE2MzQyODQ5/NzAtNzEyNy5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/20595541",
+   "added": "2025-09-04T12:05:53-07:00"
+  },
+  {
+   "id": 20450800,
+   "title": "Bluey The Album",
+   "artist": "Joff Bush, The Bluey Music Team",
+   "year": 2021,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/w7EouaxXoWSk4mVdqjvTlTmATGI4f19RzFOi52ZWfxU/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDUw/ODAwLTE3MTk2NTIx/MTEtNTI3NS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/20450800",
+   "added": "2025-09-04T12:05:14-07:00"
+  },
+  {
+   "id": 2433799,
+   "title": "Giant For A Day",
+   "artist": "Gentle Giant",
+   "year": 1978,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/MlKHVc8f1cQS4EwnGYLSQ4JwG20V3VaSc8KixqIHIuY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzM3/OTktMTY4MzQ5MzA2/NC0zMjgxLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/2433799",
+   "added": "2025-09-04T12:04:46-07:00"
+  },
+  {
+   "id": 13386167,
+   "title": "Mother Earth's Plantasia",
+   "artist": "Mort Garson",
+   "year": 2019,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/tJAKP1NYBXEXLmSGRNg67yBBroloy3YUAVo_b706HJg/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg2/MTY3LTE2MjY1NjU1/MjQtMzY3My5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/13386167",
+   "added": "2025-09-04T12:03:50-07:00"
+  },
+  {
+   "id": 8662288,
+   "title": "Wede Harer Guzo",
+   "artist": "Hailu Mergia, Dahlak Band",
+   "year": 2016,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/CG681EidOXrsFNJ5sWc9LZw-w_JPo8IUXvs3TRJ_BZE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NjIy/ODgtMTQ2NjE0MzAx/NS03MTYzLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/8662288",
+   "added": "2025-09-04T12:02:24-07:00"
+  },
+  {
+   "id": 31290734,
+   "title": "Som, Sangue E Raça",
+   "artist": "Dom Salvador E Abolição",
+   "year": 2024,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/U2ekyfT6fYqcAnFCtmlWnMREYqoIOYK6V0H_SyoXQWc/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjkw/NzM0LTE3MjE2Njc2/MjgtNTcyMS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/31290734",
+   "added": "2025-09-04T12:01:47-07:00"
+  },
+  {
+   "id": 31725140,
+   "title": "Selling England By The Pound",
+   "artist": "Genesis",
+   "year": 2024,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/hzdq4o6FZu-lWgashr8UMJwe5RHhYtNeM_L95duHpxM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzI1/MTQwLTE3MjYyMzY2/NzMtMTE5My5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/31725140",
+   "added": "2025-09-04T12:00:08-07:00"
+  },
+  {
+   "id": 33329562,
+   "title": "Time Out",
+   "artist": "The Dave Brubeck Quartet",
+   "year": 2024,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/E3AOtxbA4jzM7oKrT0-lgZ4biyeJdZEeZdC0KP-Kl5c/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzI5/NTYyLTE3NDEyNzY3/MzQtMzU2Ni5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/33329562",
+   "added": "2025-09-04T11:59:33-07:00"
+  },
+  {
+   "id": 14571078,
+   "title": "The Pure Souls = הנשמות הטהורות",
+   "artist": "The Pure Souls, The Pure Souls",
+   "year": null,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/e4WyPa2CqCHEb77RfqBMEttNRE-6pgDzIeIFG5luGKk/rs:fit/g:sm/q:90/h:600/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTcx/MDc4LTE1NzczNTky/NTEtNzQ2Mi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/14571078",
+   "added": "2025-09-04T11:58:08-07:00"
+  },
+  {
+   "id": 7606066,
+   "title": "Kind Of Blue",
+   "artist": "Miles Davis",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/snjTBhy7S6FkxJ2v_dEiIK1aBPbDMFLSYNYhyIJ9jaQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDYw/NjYtMTQ0NTAxMDM0/MC00NjgzLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/7606066",
+   "added": "2025-09-04T11:57:24-07:00"
+  },
+  {
+   "id": 1120490,
+   "title": "Disraeli Gears",
+   "artist": "Cream",
+   "year": 1977,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/OAQJGQDDIl5oIfnzm_cdyw_b36TdcyVq4sb36JocrAI/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjA0/OTAtMTE5MzY1MTYz/Ny5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/1120490",
+   "added": "2025-09-04T11:56:47-07:00"
+  },
+  {
+   "id": 15833366,
+   "title": "Getz / Gilberto",
+   "artist": "Stan Getz, João Gilberto, Antonio Carlos Jobim",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/wzaZfVJdzF5hyvqTQtvu_AnkSr399ZjrL-qxx5UrbkU/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODMz/MzY2LTE3NTU5Njk5/NTMtNjE3Ny5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/15833366",
+   "added": "2025-09-04T11:55:46-07:00"
+  },
+  {
+   "id": 8345545,
+   "title": "Deep Purple In Rock",
+   "artist": "Deep Purple",
+   "year": 2016,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/HuGCItVUuiWqucSWoz6mhFh-EE2DIxq5H9TX18CriVM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNDU1/NDUtMTQ3MDk3NjY2/Mi0yNDMzLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/8345545",
+   "added": "2025-09-04T11:55:14-07:00"
+  },
+  {
+   "id": 22792835,
+   "title": "The Ceiling",
+   "artist": "iogi",
+   "year": 2022,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/T9-kLvgNszqh6bYE1HlwNqoGA7oQCTb8HbXPTqDfL0I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzky/ODM1LTE2NDkzMTUz/NTAtMjEwMS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/22792835",
+   "added": "2025-09-04T11:54:08-07:00"
+  },
+  {
+   "id": 390411,
+   "title": "The Low End Theory",
+   "artist": "A Tribe Called Quest",
+   "year": 1996,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/DpgfGsnv80b9T_afDjWYiadeeMft7zzTlTrcuyJ41mM/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDQx/MS0xNDMzMDA1Mzc0/LTMzODkuanBlZw.jpeg",
+   "url": "https://www.discogs.com/release/390411",
+   "added": "2025-09-04T11:52:17-07:00"
+  },
+  {
+   "id": 572308,
+   "title": "3 Feet High And Rising",
+   "artist": "De La Soul",
+   "year": 1989,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/eaBhMWnoKP-uWc80KU-BlGgMCwdYS2TqHZmQdHy939E/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjMw/OC0xNjEyMjY3MjMx/LTg4NzUuanBlZw.jpeg",
+   "url": "https://www.discogs.com/release/572308",
+   "added": "2025-09-04T11:51:07-07:00"
+  },
+  {
+   "id": 8617629,
+   "title": "Ride The Lightning",
+   "artist": "Metallica",
+   "year": 2016,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/lHcnyeMozIqNd8uNUMA4QSHg9Nj1oD-x-ap-Do1F5lY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTc2/MjktMTQ2NTIzNTgy/Ni03MTc0LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/8617629",
+   "added": "2025-09-04T11:50:26-07:00"
+  },
+  {
+   "id": 6658888,
+   "title": "The High Windows = החלונות הגבוהים",
+   "artist": "The High Windows",
+   "year": 2014,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/EhWi4iyLTDiW4UX6y-wnY4RVDVxxPLLLj4PcGGRrAyA/rs:fit/g:sm/q:90/h:193/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTg4/ODgtMTY4OTUzNDE2/Ni0yMTE1LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/6658888",
+   "added": "2025-09-04T11:49:51-07:00"
+  },
+  {
+   "id": 27366222,
+   "title": "Five Easy Hot Dogs",
+   "artist": "Mac Demarco",
+   "year": 2023,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/gJoEM1YSmev7MeA_RLxbMOfvWSibPozL2aFBFcK38v8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzY2/MjIyLTE2ODc3MjM4/ODctMjI2OC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/27366222",
+   "added": "2025-09-04T11:48:07-07:00"
+  },
+  {
+   "id": 14063444,
+   "title": "Another One",
+   "artist": "Mac Demarco",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/JefJUz6dCLchJufdgd6bRDRMnwuDAe50MpNos4GaEzo/rs:fit/g:sm/q:90/h:316/w:316/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDYz/NDQ0LTE1ODY0NDky/ODktMjUyOS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/14063444",
+   "added": "2025-09-04T11:47:36-07:00"
+  },
+  {
+   "id": 3964901,
+   "title": "2",
+   "artist": "Mac Demarco",
+   "year": 2012,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/STLbeE1zyja42aaaJWyjM7ijnjg8Uw0ZxY-EsWyohmo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjQ5/MDEtMTUwOTM4NDQy/OS02MjgxLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/3964901",
+   "added": "2025-09-04T11:47:14-07:00"
+  },
+  {
+   "id": 5552990,
+   "title": "Salad Days",
+   "artist": "Mac Demarco",
+   "year": 2014,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/EcAj2s7ZyIeRTfsVZRCkIAZhZKL_t45YOAsfWPEMIFE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTI5/OTAtMTM5NjQwNjY1/OC02OTA1LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/5552990",
+   "added": "2025-09-04T11:45:48-07:00"
+  },
+  {
+   "id": 32341665,
+   "title": "God Of War",
+   "artist": "Bear McCreary",
+   "year": 2024,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/G9lE9RN2UWu_ulqx6X6teLUKZvxyMfBkrC_oEulC51s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzQx/NjY1LTE3MzIxODI5/NDYtOTg4NS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/32341665",
+   "added": "2025-09-04T11:37:05-07:00"
+  },
+  {
+   "id": 30156695,
+   "title": "American Dream",
+   "artist": "21 Savage",
+   "year": 2024,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/6540kDA3YFDWUwRSE5XHnOuCOh8KRCfuLoIgQJuFX1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTU2/Njk1LTE3MTA5NzQw/MzItMzk4Ni5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/30156695",
+   "added": "2025-09-04T11:36:17-07:00"
+  },
+  {
+   "id": 33052227,
+   "title": "GNX",
+   "artist": "Kendrick Lamar",
+   "year": 2025,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/lezAobd90-o0kjeuzkFshknSyQjPby4CE9pLi0-G_Bw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMDUy/MjI3LTE3Mzg4OTkx/ODktNDkzMC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/33052227",
+   "added": "2025-09-04T11:34:52-07:00"
+  },
+  {
+   "id": 14665660,
+   "title": "Efil4zaggin",
+   "artist": "N.W.A.",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/9-hPL0Q9S3FhtH-IWQ2IUvkcNLyZRg_aD2XStul45W0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjY1/NjYwLTE1NzkyMTIz/MDctODM0MS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/14665660",
+   "added": "2025-09-04T11:34:04-07:00"
+  },
+  {
+   "id": 10676369,
+   "title": "Illmatic",
+   "artist": "Nas",
+   "year": 2017,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/gQuh1hWKY_6saeZbrxuKwYfnitm7qN2jCkfhRZn8ka4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc2/MzY5LTE1NzEzMjU1/MjYtNTcyNy5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/10676369",
+   "added": "2025-09-04T11:31:48-07:00"
+  },
+  {
+   "id": 20524276,
+   "title": "The Chronic",
+   "artist": "Dr. Dre",
+   "year": 2021,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/34x-cL3Vq1lt1HgsR2C0b7ZXNADMiCYk72uK_FsFYXQ/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTI0/Mjc2LTE2NjE5MTA4/MDAtMzMzMy5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/20524276",
+   "added": "2025-09-04T11:30:49-07:00"
+  },
+  {
+   "id": 3555784,
+   "title": "The Money Store",
+   "artist": "Death Grips",
+   "year": 2012,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/Kt8YtYoud2bKdlxIT-nuC10j6xVCYz31BrODde-yvDk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTU3/ODQtMTQyNzM4Mjg2/My05OTE0LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/3555784",
+   "added": "2025-09-04T11:30:23-07:00"
+  },
+  {
+   "id": 6923011,
+   "title": "Exmilitary",
+   "artist": "Death Grips",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/COsH3H1V0QF7-pwOOkfbEYBm6XSVw5Z8EyAPuQ3jyjk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjMw/MTEtMTQyOTU4OTg3/Ni02NzM3LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/6923011",
+   "added": "2025-09-04T11:29:50-07:00"
+  },
+  {
+   "id": 11815836,
+   "title": "The Freewheelin' Bob Dylan",
+   "artist": "Bob Dylan",
+   "year": 2018,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/4ZoFrE5Qdh9YeHnvxMVZLeGXTHktcZGM6Yo2ZwfvwyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODE1/ODM2LTE1MzM2OTE5/NTAtODcyMi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/11815836",
+   "added": "2025-09-04T11:26:42-07:00"
+  },
+  {
+   "id": 2968639,
+   "title": "Arthur Verocai",
+   "artist": "Arthur Verocai",
+   "year": 1972,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/-1nPkTHIH-SOF7bhgF-ivu3MmnLaRrF4F3yOh8gmJ-s/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njg2/MzktMTU5Mzc3ODcz/OC01MDQwLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/2968639",
+   "added": "2025-09-04T11:24:12-07:00"
+  },
+  {
+   "id": 26767817,
+   "title": "עבודת כפיים",
+   "artist": "Teapacks",
+   "year": 2023,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/eK3s7a8otsEoSwlcxFxEuj7xYxzeVvgBOzmBmoXKF9o/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzY3/ODE3LTE2ODIxNzQw/MDYtMjYyOC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/26767817",
+   "added": "2025-09-04T11:09:30-07:00"
+  },
+  {
+   "id": 27109986,
+   "title": "החיים שלך בלאפה",
+   "artist": "Teapacks",
+   "year": 2023,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/cCkLXSD7okmSQ4MABMfcb-6Ni8HCa3cu1i4QwhNjdZ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTA5/OTg2LTE2OTU2Mjg2/MjEtMTc1OS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/27109986",
+   "added": "2025-09-04T11:09:05-07:00"
+  },
+  {
+   "id": 9200786,
+   "title": "Licensed To Ill",
+   "artist": "Beastie Boys",
+   "year": 2016,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/VQBJDMFUTaCBqS7ObBQIty7ZFgdv5p8rUvUw5bWTW0U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDA3/ODYtMTQ3NjU1MDMy/OS05MjQ2LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/9200786",
+   "added": "2025-09-04T11:08:22-07:00"
+  },
+  {
+   "id": 14923406,
+   "title": "Blood Sugar Sex Magik",
+   "artist": "Red Hot Chili Peppers",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/51CZBcv-2P5fneeh8WZBa3oqeWb1uOduzYD747JJpns/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTIz/NDA2LTE1ODc3MzEz/NzUtMTUxNS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/14923406",
+   "added": "2025-09-04T11:07:31-07:00"
+  },
+  {
+   "id": 26914931,
+   "title": "שירי מרפסת",
+   "artist": "רועי כפרי, טל טירנגל",
+   "year": 2023,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/NceYnnr7OoliFAF2tXNIGz_WJkAv0H6E91_3gusWulY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTE0/OTMxLTE2ODI3MTc4/NTMtOTcwOS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/26914931",
+   "added": "2025-09-04T11:06:15-07:00"
+  },
+  {
+   "id": 8127535,
+   "title": "הכבש הששה-עשר = The Sixteenth Lamb",
+   "artist": "Yonathan Geffen, Yoni Rechter, Gidi Gov, Yehudit Ravitz, David Broza",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/7zuEh-k_Ox58ixZGLXZn8QGNKnp4x1NdyurBJeN2JGM/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjc1/MzUtMTU4MzY3OTEz/MS02MTYzLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/8127535",
+   "added": "2025-09-04T11:05:01-07:00"
+  },
+  {
+   "id": 24760220,
+   "title": "Mabool - The Story Of The Three Sons Of Seven",
+   "artist": "Orphaned Land",
+   "year": 2022,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/CvCSokVnPIY1uXPeiiOqpp0kKrssNZsjNWwYIsUAQTs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzYw/MjIwLTE2NjUyNDQz/ODQtNzc3Ny5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/24760220",
+   "added": "2025-09-04T11:04:12-07:00"
+  },
+  {
+   "id": 15632459,
+   "title": "Sahara",
+   "artist": "Orphaned Land",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/HTRxUh5EfhBwQmNCzTrChDK720mGvomVSDn8ovWpi58/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjMy/NDU5LTE1OTQ5MDY5/MjYtMTQyNi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/15632459",
+   "added": "2025-09-04T11:02:50-07:00"
+  },
+  {
+   "id": 10022995,
+   "title": "This Old Dog",
+   "artist": "Mac Demarco",
+   "year": 2017,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/LMg4PovK3E0NQwdXLJAXyS3SWMf02i6jBqefXH3tvXc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDIy/OTk1LTE0OTAyOTUw/MTktMTMzOC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/10022995",
+   "added": "2025-09-04T11:01:26-07:00"
+  },
+  {
+   "id": 13951666,
+   "title": "In The Court Of The Crimson King",
+   "artist": "King Crimson",
+   "year": 2018,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/vbiHMNyNjwZpB1FmJ_lBWBn5sKgeVpxVHmOi41M8CYg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTUx/NjY2LTE1NjQ3Njk1/MDctNjY0OC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/13951666",
+   "added": "2025-09-04T10:59:27-07:00"
+  },
+  {
+   "id": 6224441,
+   "title": "Houses Of The Holy",
+   "artist": "Led Zeppelin",
+   "year": 2014,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/BoRNUDXI1YwA96M0FGilwQtPP7WsoonnzWqINs-qV8s/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjQ0/NDEtMTQyNDM4MDcx/Mi02MDI3LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/6224441",
+   "added": "2025-09-04T10:57:01-07:00"
+  },
+  {
+   "id": 19502752,
+   "title": "Led Zeppelin II",
+   "artist": "Led Zeppelin",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/jkKBZm4Ag9YWIkloipLdRe6OcnyU_9Y8UkWOgWk4w84/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTAy/NzUyLTE2NzgxODgy/NjQtNDUzMC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/19502752",
+   "added": "2025-09-04T10:56:37-07:00"
+  },
+  {
+   "id": 2440818,
+   "title": "Plastic Beach",
+   "artist": "Gorillaz",
+   "year": 2010,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/MuLrvRctIA1_1pS9REPh1l9FnwmWY2iDPAMNtdthEl0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDA4/MTgtMTQwMTM3MTA0/MC0yNjI0LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/2440818",
+   "added": "2025-09-04T10:55:46-07:00"
+  },
+  {
+   "id": 26331032,
+   "title": "Lyfë",
+   "artist": "Yeat",
+   "year": 2022,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/4dtZr2O8082PdPWidqEvSYpmi4ssZrV06E-lU41cXRQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzMx/MDMyLTE2ODA0Mzk4/MzEtNDQwMS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/26331032",
+   "added": "2025-09-04T10:55:07-07:00"
+  },
+  {
+   "id": 15968317,
+   "title": "Damn.",
+   "artist": "Kendrick Lamar",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/LfqjkiJdKPfZUcFCihM0tDbkmXvdpklHD8zsOS58kPU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTY4/MzE3LTE3MzQyNjgx/MjAtMzA3Ni5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/15968317",
+   "added": "2025-09-04T10:54:39-07:00"
+  },
+  {
+   "id": 2728696,
+   "title": "Kill Bill Vol. 2 (Original Soundtrack)",
+   "artist": "Various",
+   "year": 2004,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/D7ehNR7wbSZ0xgQnptW4COG7_e3C11n5sehPwy1BM-I/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjg2/OTYtMTM2MzU2OTkz/OC0yMTc3LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/2728696",
+   "added": "2025-09-04T10:54:13-07:00"
+  },
+  {
+   "id": 441066,
+   "title": "Kill Bill Vol. 1 (Original Soundtrack)",
+   "artist": "Various",
+   "year": 2003,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/kQK7bzDkNbWuXwVwTBjd8TlNdd-W2bjz1b54FKcsyUo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTA2/Ni0xMzcwMDMyMjY2/LTgwNjcuanBlZw.jpeg",
+   "url": "https://www.discogs.com/release/441066",
+   "added": "2025-09-04T10:53:00-07:00"
+  },
+  {
+   "id": 5759979,
+   "title": "Never Mind The Bollocks, Here's The Sex Pistols",
+   "artist": "Sex Pistols",
+   "year": 2014,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/6Rpky0lc5XfRJiZMR7Lnnh3FyL7TAsw54sw2YXd_DdE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTk5/NzktMTU1NjgyMDgx/OS0yMjE0LnBuZw.jpeg",
+   "url": "https://www.discogs.com/release/5759979",
+   "added": "2025-09-04T10:52:11-07:00"
+  },
+  {
+   "id": 29681815,
+   "title": "Tarkus",
+   "artist": "Emerson, Lake & Palmer",
+   "year": null,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/a03qm_6EW3Q7Zbq8B83HsAJLSydk9gDZxLlJPDJNaNE/rs:fit/g:sm/q:90/h:301/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njgx/ODE1LTE3MDY5NTc0/MTctMzk1Ny5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/29681815",
+   "added": "2025-09-04T10:51:23-07:00"
+  },
+  {
+   "id": 10102967,
+   "title": "The Soft Parade",
+   "artist": "The Doors",
+   "year": null,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/6ZyzhmwKJHMl61w1FXern2RotgYCo6ApOmLPMOClbzY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTAy/OTY3LTE1NDczOTYx/NTYtMTE1OC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/10102967",
+   "added": "2025-09-04T10:50:56-07:00"
+  },
+  {
+   "id": 14676953,
+   "title": "Pavarotti's Greatest Hits",
+   "artist": "Luciano Pavarotti",
+   "year": 1980,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/rE45jb_cFPbzJUySgZMrIcfOOF_i9XY3B1maByxWSVI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njc2/OTUzLTE1Nzk0NDAw/MDUtOTc0MS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/14676953",
+   "added": "2025-09-04T10:50:15-07:00"
+  },
+  {
+   "id": 5581118,
+   "title": "מיץ פטל - 3 סיפורים לילדים מאת: חיה שנהב",
+   "artist": "Chaim Yavin",
+   "year": 1976,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/0vSvbZZ7oJ1fgw1IXz52EDIxbQULgMoCB6mJHlsFQMA/rs:fit/g:sm/q:90/h:585/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODEx/MTgtMTQwNTA1NzU2/NC05NjM2LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/5581118",
+   "added": "2025-09-04T10:49:32-07:00"
+  },
+  {
+   "id": 16925874,
+   "title": "Do Not Pass Me By",
+   "artist": "Pastor T. L. Barrett",
+   "year": 2021,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/ymwDX7heGyolcY627epn2wYvOI_MPEOzEMiW_efnkGw/rs:fit/g:sm/q:90/h:600/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTI1/ODc0LTE3MDg3MzM4/ODAtNTQxMy5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/16925874",
+   "added": "2025-09-04T10:48:32-07:00"
+  },
+  {
+   "id": 5517271,
+   "title": "Come Closer To Me",
+   "artist": "Nat King Cole",
+   "year": null,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/AsudD06ASbQ-Nt0nvLxfNoKw6yMLfzUvVmxXK6r6S80/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTcy/NzEtMTM5NTQyNzI5/OS02MTc2LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/5517271",
+   "added": "2025-09-04T10:43:34-07:00"
+  },
+  {
+   "id": 11116451,
+   "title": "Ten",
+   "artist": "Pearl Jam",
+   "year": 2017,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/rttPGqFmPw8eqZNCMNE6IpHNcCV22Z-p0DQ5hAL50RI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTE2/NDUxLTE1MTE1Mzk0/MTYtMzkyMi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/11116451",
+   "added": "2025-09-04T10:42:15-07:00"
+  },
+  {
+   "id": 4725565,
+   "title": "Trans-Europe Express",
+   "artist": "Kraftwerk",
+   "year": 1984,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/nSS2fb1Qc4-kYp_tlK35iinayI6fCL5GJYIlwWyBAhs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MjU1/NjUtMTUxNzY5NDA5/NS0yMDM1LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/4725565",
+   "added": "2025-09-04T10:41:45-07:00"
+  },
+  {
+   "id": 14756037,
+   "title": "Texas Sun",
+   "artist": "Khruangbin, Leon Bridges",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/defWwMAYFZzVaDwsCfMTFxXNAz4Tbk8doqkFmdV2sZM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzU2/MDM3LTE1OTc1MTcx/MjMtNTg5My5wbmc.jpeg",
+   "url": "https://www.discogs.com/release/14756037",
+   "added": "2025-09-04T10:40:55-07:00"
+  },
+  {
+   "id": 15890569,
+   "title": "Этажи = Etazhi",
+   "artist": "Молчат Дома, Молчат Дома",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/dzEQ0cptaUFQr7313PB8ln64cXPLJoiy48vRFWny8-k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODkw/NTY5LTE1OTk2NzAw/MDItMjI3MC5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/15890569",
+   "added": "2025-09-04T10:39:48-07:00"
+  },
+  {
+   "id": 7823824,
+   "title": "100% Electronica",
+   "artist": "George Clanton",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/GPKxWhjQ4s4y8hM2ywZezOP-MJwL8Tyh0TNvaC2Ca2Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MjM4/MjQtMTQ0OTU0MjMw/MC05NjAyLmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/7823824",
+   "added": "2025-09-04T10:39:02-07:00"
+  },
+  {
+   "id": 10854520,
+   "title": "Undercurrent",
+   "artist": "Bill Evans, Jim Hall",
+   "year": 2017,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/5SnYbP0ru6akRMmGIrd3OrfLIMIK7EbxnzPUzj0CFoM/rs:fit/g:sm/q:90/h:437/w:432/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODU0/NTIwLTE1MDU0MDcx/OTItMTEyMS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/10854520",
+   "added": "2025-09-04T10:35:00-07:00"
+  },
+  {
+   "id": 12009384,
+   "title": "Wide Awake!",
+   "artist": "Parquet Courts",
+   "year": 2018,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/-guD-oQww0n9mHJf_31s6unpp9oE0-VqkjIuLlwTTzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDA5/Mzg0LTE1OTQ1Mzk2/NjUtOTM0NS5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/12009384",
+   "added": "2025-09-04T10:34:36-07:00"
+  },
+  {
+   "id": 12403279,
+   "title": "2112",
+   "artist": "Rush",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/e0aUTAInb9_0P6EaKAmLnHSPiFJwi3mcf9asBLwnqk8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDAz/Mjc5LTE1MzQ1ODcx/OTQtMjYyNi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/12403279",
+   "added": "2025-09-04T10:33:59-07:00"
+  },
+  {
+   "id": 14818114,
+   "title": "Modal Soul",
+   "artist": "Nujabes",
+   "year": 2020,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/cbBAP2k0Ed45TWu60hfEWtgWV6OWPBnUa6mmKkiB-ek/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODE4/MTE0LTE1ODIyMDIy/NjAtNzI2Mi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/14818114",
+   "added": "2025-09-04T10:32:48-07:00"
+  },
+  {
+   "id": 13915177,
+   "title": "Live At Tribal Gathering, Luton, UK 24 May 1997",
+   "artist": "Kraftwerk",
+   "year": 2019,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/09ROYGPbGPkrSPX7q7NetknKRjSUIFQ1aEz2pAgGPjY/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTE1/MTc3LTE1NjUxOTM1/NDEtNDE0Ni5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/13915177",
+   "added": "2025-09-04T10:32:08-07:00"
+  },
+  {
+   "id": 1978385,
+   "title": "Die Mensch•Maschine",
+   "artist": "Kraftwerk",
+   "year": 2009,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/hhehdsFz7awIBvyAOT8l8dZUBTCTkWdR06GhJVMbQik/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzgz/ODUtMTM3MDA3Mzk5/NS03MTI4LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/1978385",
+   "added": "2025-09-04T10:31:25-07:00"
+  },
+  {
+   "id": 7329433,
+   "title": "Pictures At An Exhibition",
+   "artist": "Emerson, Lake & Palmer",
+   "year": 1971,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/COmQSN6S6v-3T3UuxwdjFPw-oytmNN9hMGK65VEGOnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjk0/MzMtMTY2ODI4Mjgw/Mi0xNjg4LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/7329433",
+   "added": "2025-09-04T10:30:38-07:00"
+  },
+  {
+   "id": 27444216,
+   "title": "Take Me To Your Leader",
+   "artist": "King Ghidra",
+   "year": 2023,
+   "format": "All Media",
+   "cover": "https://i.discogs.com/NTiegA2xT_s7qqIl3HOxQBjggb4yI6fsNHRENzeBc7w/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDQ0/MjE2LTE3NDE5NDY0/MzItNzY1Ny5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/27444216",
+   "added": "2025-09-04T10:27:20-07:00"
+  },
+  {
+   "id": 7467817,
+   "title": "At Folsom Prison",
+   "artist": "Johnny Cash",
+   "year": 2015,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/Tj6Zqr88D3wDx29jkt85X5IeykTE1Z9hAd-6G8Hhd8Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Njc4/MTctMTYyODAxMDQ0/My0zNTI5LmpwZWc.jpeg",
+   "url": "https://www.discogs.com/release/7467817",
+   "added": "2025-09-04T10:25:52-07:00"
+  }
+ ],
+ "updated": "2026-12-21T21:21:49+00:00"
+}
