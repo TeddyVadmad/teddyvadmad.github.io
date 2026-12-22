@@ -95,7 +95,16 @@ p { margin: 0; }
 .track.now .no { color: var(--red); }
 .track.now .no::before { content: '▶ '; }
 
-/* Liner notes */
+/* Projects */
+.side-gap { margin-top: 48px; }
+.projects { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; }
+.projects h3 { font: 600 26px/1.2 var(--serif); margin-bottom: 8px; }
+.projects a { text-decoration-color: var(--red); text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.projects a:hover { color: var(--red); }
+.projects p { color: var(--ink-soft); }
+.projects .tags { font: 400 13px/1.6 var(--mono); color: var(--muted); margin-top: 10px; }
+
+/* About */
 .notes { background: var(--paper-2); }
 .notes-grid { display: grid; grid-template-columns: 260px 1fr; gap: 56px; }
 .notes h2 { font: italic 600 clamp(36px, 4.5vw, 52px)/1 var(--serif); }
@@ -128,8 +137,6 @@ p { margin: 0; }
 .contact-list li > span:first-child { font: 500 13px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: 6px; }
 .contact-list a { text-decoration-color: var(--red); text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
 .contact-list a:hover { color: var(--red); }
-.linkish { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; text-decoration-thickness: 1.5px; text-align: left; }
-.linkish:hover { color: var(--red); }
 .after-hours { margin-top: 64px; max-width: 760px; }
 .after-hours h3 { font: italic 600 30px var(--serif); }
 .after-hours > p { color: var(--ink-soft); margin: 6px 0 10px; }
@@ -143,7 +150,8 @@ p { margin: 0; }
 @media (max-width: 960px) {
   .hero-grid { grid-template-columns: 1fr; gap: 48px; }
   .record { max-width: 520px; }
-  .sides, .credit-list { grid-template-columns: 1fr; gap: 0; }
+  .sides, .credit-list, .projects { grid-template-columns: 1fr; }
+  .sides, .credit-list { gap: 0; }
   .side + .side { margin-top: 48px; }
   .notes-grid, .bonus-grid { grid-template-columns: 1fr; gap: 28px; }
   .notes-text { columns: 1; }
@@ -151,16 +159,16 @@ p { margin: 0; }
 }
 @media (max-width: 640px) {
   body { font-size: 18px; }
-  .bar { padding: 12px 18px; }
-  .bar nav { gap: 16px; overflow-x: auto; }
-  .bar { font-size: 12px; white-space: nowrap; }
-  .bar nav a:nth-child(1), .bar nav a:nth-child(2), .bar nav a:nth-child(3) { display: none; }
+  html { scroll-padding-top: 84px; }
+  .bar { flex-direction: column; align-items: stretch; gap: 8px; padding: 12px 18px; font-size: 12px; letter-spacing: .02em; white-space: nowrap; }
+  .bar nav { justify-content: space-between; gap: 8px; }
   .sleeve-meta span:last-child { display: none; }
   .hero { padding: 40px 0 56px; }
   .paper { padding: 64px 0; }
   .section-head { flex-direction: column; align-items: flex-start; gap: 8px; }
   .section-head p { text-align: left; }
-  .track { grid-template-columns: 34px 1fr; }
+  .track { grid-template-columns: 44px 1fr; gap: 6px 10px; }
+  .track .no { grid-row: 1; padding: 0; font-size: 13px; white-space: nowrap; }
   .track .time { position: static; grid-column: 2; grid-row: 1; padding: 0; font-size: 12px; color: var(--muted); }
   .track h4, .track .place { padding-right: 0; }
   .track .body { grid-column: 2; }
@@ -174,11 +182,11 @@ p { margin: 0; }
   .record:hover .disc span, .bonus:hover .mini-disc span { animation: none; }
 }
 
-/* ── Print: the page becomes a one-file CV ── */
+/* ── Print: the page prints as a plain CV ── */
 @media print {
   @page { margin: 16mm; }
   body { background: #fff; font-size: 11pt; }
-  .bar, .record, .actions, .bonus, .after-hours, .foot, .kicker, .notes h2, .sig { display: none !important; }
+  .bar, .record, .actions, .bonus, #projects, .foot, .kicker, .sig { display: none !important; }
   .hero { background: #fff; color: #000; padding: 0 0 12pt; }
   .hero-grid { display: block; }
   .intro h1 { font-size: 28pt; margin: 0; }
@@ -197,7 +205,6 @@ p { margin: 0; }
   .track h4 { font-size: 12pt; }
   .track .body > p:not(.place):not(.tags) { font-size: 10pt; }
   .credit-list div, .contact-list li { padding: 4pt 0; font-size: 10.5pt; }
-  .js-print { display: none; }
   a { text-decoration: none; }
   .wrap { width: 100%; }
 }
