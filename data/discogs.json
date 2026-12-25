@@ -1,7 +1,17 @@
 {
  "username": "Dubonchik",
- "total": 95,
+ "total": 96,
  "releases": [
+  {
+   "id": 39072245,
+   "title": "Grand Theft Auto VI: The Album",
+   "artist": "Various",
+   "year": 2026,
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/9I9e4TZ3u5SyCGTUo3ljQD9Xc_EA5Xp1W7TyBH7UHRk/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDcy/MjQ1LTE3OTU4OTgx/MTEtNDc1Mi5qcGVn.jpeg",
+   "url": "https://www.discogs.com/release/39072245",
+   "added": "2026-12-25T04:12:04-08:00"
+  },
   {
    "id": 38035488,
    "title": "Vol.1",
@@ -953,5 +963,5 @@
    "added": "2025-09-04T10:25:52-07:00"
   }
  ],
- "updated": "2026-12-21T21:21:49+00:00"
+ "updated": "2026-12-25T13:54:59+00:00"
 }
